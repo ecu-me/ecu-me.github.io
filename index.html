@@ -143,7 +143,7 @@
     p { margin: 0 0 16px; }
     .cards {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: 1fr;
       gap: 18px;
     }
     .card {
@@ -239,10 +239,9 @@
     <div class="header-inner">
       <a class="brand" href="#top">TEST PAGE</a>
       <nav aria-label="ページ内リンク">
-        <a href="#profile">プロフィール</a>
-        <a href="#themes">テーマ</a>
-        <a href="#works">業績</a>
-        <a href="#links">リンク</a>
+        <a href="#interests">関心</a>
+        <a href="#career">職務経歴</a>
+        <a href="#links">外部サイト</a>
         <a href="#contact">連絡先</a>
       </nav>
     </div>
@@ -254,74 +253,43 @@
       <h1>テスト</h1>
       <p class="roman">Test Page</p>
       <ul class="pills">
-        <li>テスト1</li>
-        <li>テスト2</li>
-        <li>テスト3</li>
+        <li>組織論</li>
+        <li>マネジメント論</li>
+        <li>組織コミュニケーション論</li>
       </ul>
-      <p class="lead">これはテストページです。本文、見出し、リンクなどは、あとから実際の内容に置き換えるための仮置きです。</p>
+      <p class="lead">組織論、マネジメント論、組織コミュニケーション論に関心を持ち、国内外のプロジェクトでPMO・ブリッジSEとして関係者間の調整とプロジェクト推進に従事してきました。営業・採用などの社内業務や管理職としての人材育成にも携わり、組織の立上げ・運営や人材配置について実務を通じて理解を深めています。</p>
     </div>
 
-    <section id="profile">
-      <div class="section-head"><h2>プロフィール</h2><span class="section-en">Profile</span></div>
-      <p>テスト本文です。ここにプロフィールや紹介文が入ります。</p>
-      <p>テスト本文です。所属、専門分野、活動内容などをここに記載します。</p>
-    </section>
 
-    <section id="themes">
-      <div class="section-head"><h2>テーマ</h2><span class="section-en">Themes</span></div>
+    <section id="interests">
+      <div class="section-head"><h2>関心</h2><span class="section-en">Interests</span></div>
       <div class="cards">
         <article class="card">
-          <h3>テスト1</h3>
-          <p>テスト本文です。テーマの説明がここに入ります。</p>
+          <h3>組織論</h3>
+          <p>組織の立上げや運営に関心を持ち、大手医療機器メーカーのグローバルヘルプデスク構想・設立において、業務設計や運用体制の構築を経験。営業・採用などの社内業務にも携わり、組織の仕組みや人材配置について実務を通じて理解を深めてきました。</p>
         </article>
         <article class="card accent-card">
-          <h3>テスト2</h3>
-          <p>テスト本文です。特に注目させたい項目にはアクセントカラーを使います。</p>
+          <h3>マネジメント論</h3>
+          <p>国内外のプロジェクトでPMO・ブリッジSEとしてプロジェクト推進を担当。顧客起点の案件獲得やプロジェクト立上げに加え、管理職としての人材育成、業務設計、進捗・課題管理などを経験してきました。</p>
+        </article>
+        <article class="card">
+          <h3>組織コミュニケーション論</h3>
+          <p>国内外の関係者や異なる専門性を持つメンバーとの協業を通じて、認識合わせ、合意形成、情報共有、利害調整に従事。特に海外チームとの連携や顧客・社内関係者間の調整を通じ、立場や文化の異なる相手とのコミュニケーションを経験してきました。</p>
         </article>
       </div>
     </section>
 
-    <section id="works">
-      <div class="section-head"><h2>主な業績</h2><span class="section-en">Works</span></div>
-      <ul class="works">
-        <li>
-          <div class="date">2026年1月</div>
-          <div>
-            <span class="work-title">テスト1</span><span class="badge">テスト</span>
-            <div class="work-note">テスト本文です。業績の詳細がここに入ります。</div>
-          </div>
-        </li>
-        <li>
-          <div class="date">2025年1月</div>
-          <div>
-            <span class="work-title">テスト2</span><span class="badge accent">注目</span>
-            <div class="work-note">テスト本文です。業績の詳細がここに入ります。</div>
-          </div>
-        </li>
-        <li>
-          <div class="date">2024年1月</div>
-          <div>
-            <span class="work-title">テスト3</span><span class="badge">テスト</span>
-            <div class="work-note">テスト本文です。業績の詳細がここに入ります。</div>
-          </div>
-        </li>
-      </ul>
+    <section id="career">
+      <div class="section-head"><h2>職務経歴</h2><span class="section-en">Career</span></div>
+      <p>国内外のプロジェクトでPMOやブリッジSEとして、関係者間の調整・プロジェクト推進を経験。営業・採用などの社内業務や、管理職としての人材育成にも従事。顧客起点の事業立上げにも注力し、大手医療機器メーカーのグローバルヘルプデスク構想・設立では、運用体制の構築からFAQ・ナレッジ整備、海外チームとの連携まで担当しました。</p>
     </section>
 
 
     <section id="links">
-      <div class="section-head"><h2>外部リンク</h2><span class="section-en">Links</span></div>
+      <div class="section-head"><h2>外部サイト</h2><span class="section-en">External Sites</span></div>
       <div class="link-list">
-        <a class="link-card" href="#test1" id="test1">
-          <span><span class="link-title">テスト1</span><span class="link-desc">テストリンクです。</span></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="link-card" href="#test2" id="test2">
-          <span><span class="link-title">テスト2</span><span class="link-desc">テストリンクです。</span></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="link-card" href="#test3" id="test3">
-          <span><span class="link-title">テスト3</span><span class="link-desc">テストリンクです。</span></span>
+        <a class="link-card" href="https://note.com/limyon">
+          <span><span class="link-title">note</span><span class="link-desc">note.com/limyon</span></span>
           <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </div>
@@ -330,8 +298,7 @@
     <section id="contact">
       <div class="section-head"><h2>連絡先</h2><span class="section-en">Contact</span></div>
       <div class="contact-box">
-        <p>テスト本文です。連絡先がここに入ります。</p>
-        <span class="contact-chip">test@example.com</span>
+        <a class="contact-chip" href="mailto:nJwhnL@gmail.com">nJwhnL@gmail.com</a>
       </div>
     </section>
   </main>
