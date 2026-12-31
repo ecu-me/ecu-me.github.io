@@ -207,24 +207,6 @@
     .link-title { display: block; color: var(--main); font-weight: 800; line-height: 1.6; }
     .link-desc { display: block; color: var(--muted); font-size: .92rem; line-height: 1.7; }
     .arrow { color: var(--accent); font-size: 1.35rem; font-weight: 800; }
-    .contact-box {
-      text-align: right;
-      border: 1px solid var(--line);
-      border-left: 5px solid var(--accent);
-      border-radius: 10px;
-      padding: 22px;
-      background: var(--surface);
-    }
-    .contact-chip {
-      display: inline-block;
-      border-radius: 999px;
-      padding: 10px 22px;
-      background: var(--main);
-      color: #fff;
-      font-weight: 700;
-      line-height: 1.6;
-    }
-    .contact-chip:hover { text-decoration: none; background: #026b94; }
     footer {
       background: var(--panel);
       color: var(--muted);
@@ -309,9 +291,10 @@
     <section id="contact">
       <div class="section-head"><h2>連絡先</h2><span class="section-en">Contact</span></div>
       <p>これまでの実績や協業に関するご相談は以下までお問い合わせください。</p>
-      <div class="contact-box">
-        <a class="contact-chip" href="mailto:nJwhnL@gmail.com">nJwhnL@gmail.com</a>
-      </div>
+      <a class="link-card" href="mailto:nJwhnL@gmail.com">
+        <span><span class="link-title">nJwhnL@gmail.com</span><span class="link-desc">メールで問い合わせる</span></span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
     </section>
   </main>
 
