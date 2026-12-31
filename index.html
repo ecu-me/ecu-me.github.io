@@ -69,20 +69,10 @@
       padding: 0 22px 88px;
     }
     .hero { padding: 76px 0 58px; }
-    .eyebrow {
-      margin: 0 0 14px;
-      color: var(--main);
-      font-size: .82rem;
-      font-weight: 800;
-      letter-spacing: .22em;
-      text-transform: uppercase;
-    }
-    .eyebrow::after {
-      content: "";
-      display: block;
+    .hero-mark {
       width: 52px;
       height: 4px;
-      margin-top: 12px;
+      margin: 0 0 22px;
       background: var(--accent);
       border-radius: 999px;
     }
@@ -93,18 +83,34 @@
       line-height: 1.18;
       letter-spacing: .02em;
     }
-    .roman {
-      margin: 10px 0 24px;
-      color: var(--muted);
-      font-size: 1.05rem;
-      letter-spacing: .08em;
+    .hero-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 30px;
+    }
+    .hero-cta {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 10px 22px;
+      background: var(--main);
+      color: #fff;
+      font-weight: 700;
+      line-height: 1.6;
+    }
+    .hero-cta:hover { text-decoration: none; background: #026b94; }
+    .nav-contact {
+      border: 1px solid var(--main);
+      border-radius: 999px;
+      padding: 2px 14px;
+      color: var(--main);
+      font-weight: 700;
     }
     .pills {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
       padding: 0;
-      margin: 0 0 26px;
+      margin: 24px 0 26px;
       list-style: none;
     }
     .pills li {
@@ -201,6 +207,7 @@
     .link-desc { display: block; color: var(--muted); font-size: .92rem; line-height: 1.7; }
     .arrow { color: var(--accent); font-size: 1.35rem; font-weight: 800; }
     .contact-box {
+      text-align: right;
       border: 1px solid var(--line);
       border-left: 5px solid var(--accent);
       border-radius: 10px;
@@ -225,12 +232,12 @@
     }
     footer p { margin: 0 0 6px; }
     @media (max-width: 640px) {
-      .header-inner { align-items: flex-start; flex-direction: column; gap: 8px; }
-      nav { justify-content: flex-start; }
+      .header-inner { padding: 12px 22px; }
+      nav .nav-secondary { display: none; }
       .hero { padding-top: 52px; }
       .cards { grid-template-columns: 1fr; }
       .works li { grid-template-columns: 1fr; gap: 2px; }
-      section { scroll-margin-top: 118px; }
+      section { scroll-margin-top: 82px; }
     }
   </style>
 </head>
@@ -239,25 +246,25 @@
     <div class="header-inner">
       <a class="brand" href="#top">Ecume</a>
       <nav aria-label="ページ内リンク">
-        <a href="#interests">関心</a>
-        <a href="#career">職務経歴</a>
-        <a href="#links">外部サイト</a>
-        <a href="#contact">連絡先</a>
+        <a class="nav-secondary" href="#interests">関心</a>
+        <a class="nav-secondary" href="#career">職務経歴</a>
+        <a class="nav-secondary" href="#links">外部サイト</a>
+        <a class="nav-contact" href="#contact">連絡先</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
     <div class="hero">
-      <p class="eyebrow">Digital Profile</p>
+      <p class="hero-mark" aria-hidden="true"></p>
       <h1>エキュム</h1>
-      <p class="roman">Ecume</p>
       <ul class="pills">
         <li>組織論</li>
         <li>マネジメント論</li>
         <li>組織コミュニケーション論</li>
       </ul>
       <p class="lead">国内外のプロジェクトでPMO・ブリッジSEとして関係者間の調整とプロジェクト推進に従事し、組織の立上げ・運営や人材配置にも携わってきました。こうした実務経験を背景に、個人として組織論・マネジメント論・組織コミュニケーション論を軸に実体験の執筆を行っています。海外プロジェクトの経験を基にした翻訳会社との取引実績もあります。</p>
+      <div class="hero-actions"><a class="hero-cta" href="#contact">実績・協業の相談へ <span aria-hidden="true">→</span></a></div>
     </div>
 
 
