@@ -41,7 +41,9 @@
     .header-inner {
       max-width: var(--max);
       margin: 0 auto;
-      padding: 14px 22px;
+      padding: 12px 22px 10px;
+    }
+    .header-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -55,12 +57,17 @@
     }
     nav {
       display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 6px 18px;
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+      gap: 18px;
+      margin-top: 8px;
+      overflow-x: auto;
+      white-space: nowrap;
       font-size: .92rem;
       line-height: 1.5;
+      scrollbar-width: none;
     }
+    nav::-webkit-scrollbar { display: none; }
     nav a { color: var(--base); }
     nav a:hover { color: var(--main); }
     main {
@@ -123,7 +130,7 @@
       background: var(--surface);
     }
     .lead { max-width: 680px; margin: 0; font-size: 1.05rem; }
-    section { padding: 42px 0 8px; scroll-margin-top: 82px; }
+    section { padding: 42px 0 8px; scroll-margin-top: 118px; }
     .section-head {
       display: flex;
       align-items: baseline;
@@ -232,24 +239,26 @@
     }
     footer p { margin: 0 0 6px; }
     @media (max-width: 640px) {
-      .header-inner { padding: 12px 22px; }
-      nav .nav-secondary { display: none; }
+      .header-inner { padding: 10px 22px 8px; }
+      nav { gap: 16px; font-size: .88rem; }
       .hero { padding-top: 52px; }
       .cards { grid-template-columns: 1fr; }
       .works li { grid-template-columns: 1fr; gap: 2px; }
-      section { scroll-margin-top: 82px; }
+      section { scroll-margin-top: 112px; }
     }
   </style>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#top">Ecume</a>
-      <nav aria-label="ページ内リンク">
-        <a class="nav-secondary" href="#interests">関心</a>
-        <a class="nav-secondary" href="#career">職務経歴</a>
-        <a class="nav-secondary" href="#links">外部サイト</a>
+      <div class="header-top">
+        <a class="brand" href="#top">Ecume</a>
         <a class="nav-contact" href="#contact">連絡先</a>
+      </div>
+      <nav aria-label="ページ内リンク">
+        <a href="#interests">関心</a>
+        <a href="#career">職務経歴</a>
+        <a href="#links">外部サイト</a>
       </nav>
     </div>
   </header>
