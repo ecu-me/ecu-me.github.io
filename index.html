@@ -7,15 +7,15 @@
   <title>エキュム</title>
   <style>
     :root {
-      --base: #4d4d4d;
-      --main: #0383b2;
-      --accent: #bb9300;
-      --bg: #e8e8e8;
-      --surface: #f2f2f2;
-      --panel: #ddebf0;
-      --accent-panel: #f3ead0;
-      --line: #d9e6eb;
-      --muted: #737373;
+      --base: #46515a;
+      --main: #176b87;
+      --accent: #b08d3e;
+      --bg: #e9e7e1;
+      --surface: #f7f5ef;
+      --panel: #e3ecec;
+      --accent-panel: #f1ead9;
+      --line: #d8d2c4;
+      --muted: #75808a;
       --max: 880px;
     }
     * { box-sizing: border-box; }
@@ -34,7 +34,7 @@
       position: sticky;
       top: 0;
       z-index: 10;
-      background: rgba(232,232,232,.96);
+      background: rgba(233,231,225,.94);
       border-bottom: 1px solid var(--line);
       backdrop-filter: blur(8px);
     }
@@ -86,7 +86,7 @@
     }
     h1 {
       margin: 0;
-      color: #222;
+      color: #24333d;
       font-size: clamp(2.5rem, 8vw, 4.6rem);
       line-height: 1.18;
       letter-spacing: .02em;
@@ -146,7 +146,7 @@
       letter-spacing: .18em;
       text-transform: uppercase;
     }
-    h3 { margin: 0 0 8px; color: #333; font-size: 1.12rem; line-height: 1.6; }
+    h3 { margin: 0 0 8px; color: #2d3d47; font-size: 1.12rem; line-height: 1.6; }
     p { margin: 0 0 16px; }
     .cards {
       display: grid;
@@ -186,7 +186,7 @@
       vertical-align: 1px;
     }
     .badge.accent { background: var(--accent); }
-    .work-title { color: #333; font-weight: 700; }
+    .work-title { color: #2d3d47; font-weight: 700; }
     .work-note { color: var(--muted); font-size: .94rem; }
     .link-list { display: grid; gap: 14px; }
     .link-card {
@@ -222,6 +222,59 @@
       .cards { grid-template-columns: 1fr; }
       .works li { grid-template-columns: 1fr; gap: 2px; }
       section { scroll-margin-top: 112px; }
+    }
+
+    /* Ecume: porcelain, sea foam, matte & shine */
+    body {
+      background:
+        radial-gradient(circle at 88% 120px, rgba(255,255,255,.72) 0 34px, transparent 35px),
+        radial-gradient(circle at 94% 210px, rgba(23,107,135,.10) 0 58px, transparent 59px),
+        radial-gradient(circle at 78% 300px, rgba(255,255,255,.55) 0 18px, transparent 19px),
+        var(--bg);
+    }
+    .site-header { border-bottom-color: rgba(176,141,62,.35); }
+    .brand { letter-spacing: .18em; }
+    .hero { position: relative; }
+    .hero::before, .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero::before {
+      width: 38px; height: 38px; opacity: .55;
+      right: 34px; top: 84px;
+      background:
+        radial-gradient(circle at 32% 28%, rgba(3,131,178,.055), rgba(3,131,178,.018) 48%, rgba(187,147,0,.018) 76%, transparent 77%);
+      box-shadow: inset -6px -7px 12px rgba(3,131,178,.030);
+    }
+    .hero::after {
+      width: 18px; height: 18px; opacity: .45;
+      right: 82px; top: 142px;
+      background: radial-gradient(circle at 34% 28%, rgba(3,131,178,.050), rgba(3,131,178,.016) 52%, rgba(187,147,0,.016) 78%, transparent 79%);
+      box-shadow: inset -3px -4px 7px rgba(3,131,178,.028);
+    }
+    .hero > * { position: relative; z-index: 1; }
+    h1 { font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; font-weight: 600; letter-spacing: .08em; }
+    .hero-mark { background: linear-gradient(90deg, var(--accent), rgba(176,141,62,.18)); }
+    .pills li {
+      border-color: rgba(23,107,135,.42);
+      background: linear-gradient(145deg, rgba(255,255,255,.88), rgba(227,236,236,.72));
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 5px 14px rgba(36,51,61,.05);
+    }
+    .section-head { border-bottom-color: rgba(176,141,62,.72); }
+    .card, .link-card {
+      border-radius: 18px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.85), 0 10px 26px rgba(36,51,61,.05);
+    }
+    .card { border: 1px solid rgba(216,210,196,.8); border-top: 3px solid rgba(23,107,135,.72); }
+    .card.accent-card { border-top-color: rgba(176,141,62,.82); }
+    .link-card { border-color: rgba(23,107,135,.42); }
+    .hero-cta { background: linear-gradient(145deg, #1d7b99, #145d76); box-shadow: 0 10px 22px rgba(23,107,135,.20); }
+    footer { background: rgba(227,236,236,.72); }
+    @media (max-width: 640px) {
+      .hero::before { width: 30px; height: 30px; right: 18px; top: 66px; }
+      .hero::after { width: 14px; height: 14px; right: 58px; top: 112px; }
     }
   </style>
 </head>
