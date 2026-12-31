@@ -10,8 +10,9 @@
       --base: #4d4d4d;
       --main: #0383b2;
       --accent: #bb9300;
-      --bg: #ffffff;
-      --panel: #eef7fa;
+      --bg: #f2f2f2;
+      --surface: #fafafa;
+      --panel: #e7f2f6;
       --accent-panel: #fbf6df;
       --line: #d9e6eb;
       --muted: #737373;
@@ -33,7 +34,7 @@
       position: sticky;
       top: 0;
       z-index: 10;
-      background: rgba(255,255,255,.96);
+      background: rgba(242,242,242,.96);
       border-bottom: 1px solid var(--line);
       backdrop-filter: blur(8px);
     }
@@ -113,7 +114,7 @@
       padding: 3px 14px;
       font-size: .9rem;
       line-height: 1.7;
-      background: #fff;
+      background: var(--surface);
     }
     .lead { max-width: 680px; margin: 0; font-size: 1.05rem; }
     section { padding: 42px 0 8px; scroll-margin-top: 82px; }
@@ -190,7 +191,7 @@
       border-radius: 10px;
       padding: 18px 20px;
       color: var(--base);
-      background: #fff;
+      background: var(--surface);
     }
     .link-card:hover {
       text-decoration: none;
@@ -204,7 +205,7 @@
       border-left: 5px solid var(--accent);
       border-radius: 10px;
       padding: 22px;
-      background: #fff;
+      background: var(--surface);
     }
     .contact-chip {
       display: inline-block;
